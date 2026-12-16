@@ -1,6 +1,6 @@
 # yougile-mcp launcher for Windows (Windows PowerShell 5.1).
 #
-# plugin/.mcp.json runs ${CLAUDE_PLUGIN_ROOT}/scripts/launch-yougile-mcp: on
+# The plugin runs scripts/launch-yougile-mcp from its bundle or .mcp.json: on
 # Windows the hosts pick launch-yougile-mcp.cmd, which runs this script; on
 # Linux the sh launcher launch-yougile-mcp next to it does the same.
 #

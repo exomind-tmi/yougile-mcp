@@ -15,6 +15,6 @@
   use to ask before the call. There is no write switch.
 - The state folder is touched only through the kit's `home` package (`github.com/exomind-tmi/mcp-plugin-kit/home`).
 - Build, launchers, packaging and CI come from mcp-plugin-kit; do not copy them here. After changing the kit's
-  templates, run its `scripts/render.sh` and commit `plugin/scripts/`; after changing `go.mod`, its `scripts/notices.sh`.
+  templates, run its `scripts/render.sh` and `scripts/bundle.sh` and commit `plugin/`; after changing `go.mod`, its `scripts/notices.sh`.
 - Tests use `internal/fakeapi` (httptest); they never call the real API. `go vet ./... && go test ./...`,
   and `CGO_ENABLED=1 go test -race ./...` before committing.
