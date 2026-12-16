@@ -1,13 +1,13 @@
 {
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "assets": {
     "windows-amd64": {
-      "url": "https://github.com/exomind-tmi/yougile-mcp/releases/download/v1.0.0/yougile-mcp_v1.0.0_windows_amd64.exe",
-      "sha256": "71a0ebbc481c72778d212844001707e73b18bcccc443d8b657dc0d31a7073056"
+      "url": "https://github.com/exomind-tmi/yougile-mcp/releases/download/v1.0.1/yougile-mcp_v1.0.1_windows_amd64.exe",
+      "sha256": "162f655134cf91b6e5ce6f21166e5792bdb387e1e24eff286514ee4fc4eb05a4"
     },
     "linux-amd64": {
-      "url": "https://github.com/exomind-tmi/yougile-mcp/releases/download/v1.0.0/yougile-mcp_v1.0.0_linux_amd64",
-      "sha256": "860980e10c5015423b7db51602ae7488c36821fc6f0b4de9e425242512b06b46"
+      "url": "https://github.com/exomind-tmi/yougile-mcp/releases/download/v1.0.1/yougile-mcp_v1.0.1_linux_amd64",
+      "sha256": "81bd23143aa307be4d1dfffdd02540b261b1bef9c35e1a43b2accc799a028386"
     }
   }
 }
